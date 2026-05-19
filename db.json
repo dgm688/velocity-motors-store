@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Performance Exhaust",
+      "description": "High-quality stainless steel exhaust system.",
+      "category": "Performance",
+      "price": 3500
+    },
+    {
+      "id": 2,
+      "name": "Carbon Steering Wheel",
+      "description": "Premium carbon fiber steering wheel.",
+      "category": "Interior",
+      "price": 420
+    },
+    {
+      "id": 3,
+      "name": "Ceramic Coating Kit",
+      "description": "Professional ceramic coating protection.",
+      "category": "Detailing",
+      "price": 90
+    }
+  ]
+}

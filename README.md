@@ -1,18 +1,80 @@
-# React + Vite
+# Velocity Motors Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+Velocity Motors Store is a React-based e-commerce application built for Module 3 at Moringa School.
 
-Currently, two official plugins are available:
+The application allows users to:
+- View products
+- Add products
+- Edit products
+- Delete products
+- Search for products
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project uses JSON Server to simulate a backend API.
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Features
 
-Note: This will impact Vite dev & build performances.
+- React Router navigation
+- Product listing
+- Add product form
+- Edit product functionality
+- Delete product functionality
+- Search functionality
+- Custom React hook
+- Responsive product cards
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React
+- Vite
+- React Router DOM
+- JSON Server
+- CSS
+
+---
+
+## Setup Instructions
+
+Clone the repository:
+
+bash git clone https://github.com/dgm688/velocity-motors-store.git 
+
+Move into project folder:
+
+bash cd velocity-motors-store 
+
+Install dependencies:
+
+bash npm install 
+
+Start frontend server:
+
+bash npm run dev 
+
+Start JSON server:
+
+bash npx json-server --watch db.json --port 3001 
+
+---
+
+## Project Structure
+
+txt src/ ├── components/ ├── hooks/ ├── pages/ ├── styles/ └── tests/ 
+
+---
+
+## Known Limitations
+
+- No authentication system
+- Uses mock backend only
+- No persistent cart functionality
+
+---
+
+## Author
+
+Duncan Macharia
